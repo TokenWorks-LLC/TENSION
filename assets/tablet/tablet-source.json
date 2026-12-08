@@ -1,0 +1,62 @@
+{
+  "objectID": 329081,
+  "title": "Proto-Cuneiform tablet with seal impressions: administrative account of barley distribution with cylinder seal impression of a male figure, hunting dogs, and boars",
+  "shortTitle": "Proto-cuneiform tablet with seal impressions",
+  "date": "ca. 3100–2900 BCE",
+  "period": "Jemdet Nasr",
+  "culture": "Sumerian",
+  "geography": "Mesopotamia, probably from Uruk (modern Warka)",
+  "medium": "Clay",
+  "dimensions": "5.4 × 6 × 4.1 cm",
+  "accessionNumber": "1988.433.1",
+  "creditLine": "Purchase, Raymond and Beverly Sackler Gift, 1988",
+  "collection": "The Metropolitan Museum of Art",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/329081",
+  "imageURL": "https://images.metmuseum.org/CRDImages/an/original/DP293243.jpg",
+  "apiURL": "https://collectionapi.metmuseum.org/public/collection/v1/objects/329081",
+  "license": "CC0 1.0 / Public Domain, The Met Open Access",
+  "licensePolicyURL": "https://www.metmuseum.org/hubs/open-access",
+  "retrieved": "2026-12-08",
+  "originalDimensions": [
+    3000,
+    4000
+  ],
+  "originalBytes": 1014869,
+  "originalSha256": "31dd48dd3ab375b7479a15cbebbe1b7c46601ad7c751bc4fb68e6b0f557bf386",
+  "derivativeChanges": "Cropped excess surrounding neutral photographic background to bounding box [450, 1000, 2550, 3100]; entire artifact retained. Proportional Lanczos downsampling and WebP encoding. No generative editing, relighting, recoloring, content replacement, or inscription alteration. Hero opacity, fading, rotation, and partial display crop are CSS presentation only.",
+  "derivativeCrop": [
+    450,
+    1000,
+    2550,
+    3100
+  ],
+  "outputs": [
+    {
+      "file": "tablet-evidence.webp",
+      "dimensions": [
+        1400,
+        1400
+      ],
+      "bytes": 250680,
+      "sha256": "af8a31e80bbaa7cbd5cf3897479a093153cd0c3d41906eec39924debf1f910ea"
+    },
+    {
+      "file": "tablet-evidence-small.webp",
+      "dimensions": [
+        768,
+        768
+      ],
+      "bytes": 75870,
+      "sha256": "f925df2cf724c200c602613d0b709327d780f5c400b2f70b75866252fb44eb7b"
+    },
+    {
+      "file": "tablet-hero.webp",
+      "dimensions": [
+        900,
+        900
+      ],
+      "bytes": 92202,
+      "sha256": "5ac1f5ae5d210ad9b11a673a97573aa4d71be59b933b063c088895b7a778013b"
+    }
+  ]
+}
